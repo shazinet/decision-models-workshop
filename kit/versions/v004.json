@@ -1,0 +1,23 @@
+{
+ "id": "v004",
+ "parent": "v003",
+ "engine": "jev",
+ "route": "typesafe",
+ "model": "jev-1.14.0",
+ "comment": "Payment fee vs extra charge: fee = a fee for using the card, a payment or a service, or a question about when fees apply; extra charge = a small unexplained amount such as 1 pound, euro or dollar",
+ "state_template": "Message from a customer to a bank's support chat:\n{text}",
+ "instructions": "What does the customer want help with?",
+ "options": {
+  "card_arrival": "The customer is waiting for a new card that was already ordered or sent: where it is, tracking it, its delivery status, why it has not come yet, how much longer until their new card arrives.",
+  "card_delivery_estimate": "The customer asks about card delivery in general: how long delivery takes, delivery to a country such as the US, when cards are shipped, choosing a delivery date or time, or getting a card quickly.",
+  "card_not_working": "The customer's card does not work.",
+  "declined_card_payment": "A card payment was declined.",
+  "pending_transfer": "The customer asks about the status or processing time of a transfer: it shows as pending or is still processing, or they paid a seller for an online purchase by transfer and ask how long a transfer, such as an EU transfer, takes.",
+  "transfer_not_received_by_recipient": "The customer sent money to a person, such as a friend or landlord, and it has not reached them: the recipient cannot see it, it is delayed or still has not arrived, or the customer asks where the money is or how long it takes to get to their friend.",
+  "pending_top_up": "A top-up is shown as pending.",
+  "top_up_failed": "A top-up did not work.",
+  "card_payment_fee_charged": "The customer asks about a fee for paying with or using the card, or for a service: why they were charged extra, why some payments have fees, or when fees apply.",
+  "extra_charge_on_statement": "The customer sees a small unexplained amount, typically 1 pound, 1 euro or 1 dollar, on the statement, app or account: an unknown or strange charge or pending payment they do not recognise, or being charged a pound too much."
+ },
+ "final": false
+}

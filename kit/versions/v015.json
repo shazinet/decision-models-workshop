@@ -1,0 +1,23 @@
+{
+ "id": "v015",
+ "parent": "v012",
+ "engine": "jev",
+ "route": "openrouter",
+ "model": "baseten/mammoth-1",
+ "comment": "Mammoth: v012 plus both the transfer and the top-up wording",
+ "state_template": "Message from a customer to a bank's support chat:\n{text}",
+ "instructions": "What does the customer want help with?",
+ "options": {
+  "card_arrival": "The customer is waiting for their new card to arrive, or wants to track it.",
+  "card_delivery_estimate": "The customer asks how long card delivery takes in general, or wants to choose or speed up the delivery.",
+  "card_not_working": "The customer's card does not work.",
+  "declined_card_payment": "A card payment was declined.",
+  "pending_transfer": "A transfer is shown as pending or is still processing.",
+  "transfer_not_received_by_recipient": "Money sent to a friend or another person has not reached them yet, or is taking long to go through.",
+  "pending_top_up": "Money was added or topped up and is still pending, missing from the balance or not usable yet.",
+  "top_up_failed": "A top-up was declined, rejected or failed.",
+  "card_payment_fee_charged": "The customer was charged a fee for a card payment.",
+  "extra_charge_on_statement": "The customer sees an extra charge on the statement."
+ },
+ "final": false
+}

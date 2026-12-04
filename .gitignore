@@ -1,0 +1,23 @@
+# Secrets: API keys live here only
+.env
+
+# System and Python files
+.DS_Store
+__pycache__/
+
+# The workshop's data and the organisers' docs (not mine to publish)
+kit/data/
+kit/AGENT-BRIEF.md
+kit/GUIDE.md
+kit/PROMPTS.md
+kit/SETUP-KEYS.md
+kit/guide.html
+
+# Files that contain message texts from the data
+kit/runs/
+kit/agent_batches/
+kit/dashboard.html
+
+# Our answers for the hidden final set
+kit/final_runs/
+kit/submission*.csv

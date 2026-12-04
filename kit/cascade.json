@@ -1,0 +1,142 @@
+{
+ "jev_version": "v004",
+ "agent_version": "v008",
+ "T": 0.55,
+ "points": [
+  {
+   "T": 0.5,
+   "deferred": 4,
+   "share": 0.02,
+   "correct": 178,
+   "accuracy": 0.89,
+   "macro_f1": 0.884913805998722,
+   "cost_per_1000": 0.048484870000000006
+  },
+  {
+   "T": 0.55,
+   "deferred": 9,
+   "share": 0.045,
+   "correct": 179,
+   "accuracy": 0.895,
+   "macro_f1": 0.8903149639805251,
+   "cost_per_1000": 0.05355487000000001
+  },
+  {
+   "T": 0.6,
+   "deferred": 13,
+   "share": 0.065,
+   "correct": 179,
+   "accuracy": 0.895,
+   "macro_f1": 0.8903149639805251,
+   "cost_per_1000": 0.05787987
+  },
+  {
+   "T": 0.65,
+   "deferred": 19,
+   "share": 0.095,
+   "correct": 180,
+   "accuracy": 0.9,
+   "macro_f1": 0.895661787939645,
+   "cost_per_1000": 0.06501487
+  },
+  {
+   "T": 0.7,
+   "deferred": 24,
+   "share": 0.12,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.07053487
+  },
+  {
+   "T": 0.75,
+   "deferred": 28,
+   "share": 0.14,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.07375987
+  },
+  {
+   "T": 0.8,
+   "deferred": 30,
+   "share": 0.15,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.07550486999999999
+  },
+  {
+   "T": 0.85,
+   "deferred": 37,
+   "share": 0.185,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.08303987000000002
+  },
+  {
+   "T": 0.9,
+   "deferred": 44,
+   "share": 0.22,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.09189987000000001
+  },
+  {
+   "T": 0.95,
+   "deferred": 62,
+   "share": 0.31,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.12316987
+  },
+  {
+   "T": 0.97,
+   "deferred": 63,
+   "share": 0.315,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.12444987000000002
+  },
+  {
+   "T": 0.99,
+   "deferred": 83,
+   "share": 0.415,
+   "correct": 181,
+   "accuracy": 0.905,
+   "macro_f1": 0.8999834808386293,
+   "cost_per_1000": 0.14492987
+  }
+ ],
+ "jev_only": {
+  "accuracy": 0.895,
+  "macro_f1": 0.8899776852089427,
+  "cost_per_1000": 0.031719870000000004,
+  "run": "r0011"
+ },
+ "agent_only": {
+  "accuracy": 0.905,
+  "macro_f1": 0.8999834808386293,
+  "cost_per_1000": 0.25353000000000003,
+  "run": "r0016"
+ },
+ "test": {
+  "T": 0.55,
+  "deferred": 8,
+  "share": 0.04,
+  "correct": 168,
+  "accuracy": 0.84,
+  "macro_f1": 0.8357965223004354,
+  "cost_per_1000": 0.05146071,
+  "jev_only": {
+   "accuracy": 0.845,
+   "macro_f1": 0.8410179727348869,
+   "cost_per_1000": 0.031720710000000006,
+   "run": "r0012"
+  }
+ }
+}
